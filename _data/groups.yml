@@ -55,6 +55,17 @@
     zip: 44227
     city: Dortmund
 
+- name: sia
+  type: rg
+  label: Surgical and Interventional AI
+  url: https://sia.ikim.nrw
+  address:
+    name: Girardethaus
+    street: Girardetstr. 2
+    additional: House 2, 2nd and 4th floor
+    zip: 45131
+    city: Essen
+
 - name: ait
   type: jrg
   group: mml
